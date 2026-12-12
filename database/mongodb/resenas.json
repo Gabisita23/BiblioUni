@@ -1,0 +1,9 @@
+[{
+  "_id": {
+    "$oid": "6b1b790f7951be26c06e9c0d"
+  },
+  "libro": "Cien años de soledad",
+  "usuario": "Maria",
+  "comentario": "Excelente libro, muy interesante",
+  "calificacion": 5
+}]
